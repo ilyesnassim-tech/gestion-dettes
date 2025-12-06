@@ -1,23 +1,29 @@
-import logo from './logo.svg';
-import './App.css';
+// src/App.js
+import React, { useState } from "react";
+import Login from "./components/Login";
+import UserDashboard from "./components/UserDashboard";
+import { users } from "./utils/storage";
+import "./App.css";
 
 function App() {
+  const [currentUser, setCurrentUser] = useState(null);
+
+  const handleLogin = (username, password) => {
+    const user = users.find(
+      (u) => u.username === username && u.password === password
+    );
+    if (user) setCurrentUser(user);
+    else alert("Nom ou mot de passe incorrect !");
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app-container">
+      <h1>Gestion des Dettes - Epicier</h1>
+      {!currentUser ? (
+        <Login onLogin={handleLogin} />
+      ) : (
+        <UserDashboard user={currentUser} />
+      )}
     </div>
   );
 }

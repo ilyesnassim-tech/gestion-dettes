@@ -1,0 +1,78 @@
+/* =============================== */
+/* ClientList.css */
+/* =============================== */
+
+.client-list-container {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.client-title {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 15px;
+}
+
+.client-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.client-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3f6ff;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.client-name {
+  font-weight: bold;
+  color: #333;
+}
+
+.client-debt {
+  font-weight: bold;
+  color: darkred;
+}
+
+.client-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn.add {
+  background: #007bff;
+  color: white;
+}
+
+.btn.reduce {
+  background: orange;
+  color: white;
+}
+
+.btn.pay {
+  background: green;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
