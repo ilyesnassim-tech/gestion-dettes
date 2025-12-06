@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/gestion-dettes/static/css/main.805df91c.css",
+    "main.js": "/gestion-dettes/static/js/main.ebdd76c7.js",
+    "index.html": "/gestion-dettes/index.html",
+    "main.805df91c.css.map": "/gestion-dettes/static/css/main.805df91c.css.map",
+    "main.ebdd76c7.js.map": "/gestion-dettes/static/js/main.ebdd76c7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.805df91c.css",
+    "static/js/main.ebdd76c7.js"
+  ]
+}
